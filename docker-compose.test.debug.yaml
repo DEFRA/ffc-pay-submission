@@ -1,7 +1,0 @@
-services:
-  ffc-pay-submission:
-    command: npm run test:debug
-    ports:
-      - "9242:9229"
-    volumes:
-      - ./app:/home/node/app

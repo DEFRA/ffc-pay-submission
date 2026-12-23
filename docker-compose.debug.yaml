@@ -1,3 +1,0 @@
-services:
-  ffc-pay-submission:
-    command: npm run start:debug
